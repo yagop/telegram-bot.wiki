@@ -14,10 +14,3 @@ Bot|Command Prefix|Telegram User|GitHub User|Code Repo
 :----------------------------------|:-------------|:--------------------------------------|:-------------------|:--------
 [@faguette](//telegram.me/faguette)| `#`          |[@kenny0](//telegram.me/kenny0)        |[Kenny](https://github.com/kenniki)|[kenniki/telegram-kybot](https://github.com/kenniki/telegram-kybot)
 [@otouto](//telegram.me/otouto)    | `!`          |[@topkecleon](//telegram.me/topkecleon)|                    |
-
-### Bots running on a user's profile:
-Telegram User|Command Prefix|Version|GitHub User|
-:------------------------------------------------------|:-------------|:------|:-------------------|
-[@DevPGSV](//telegram.me/DevPGSV)                      | `!`          |       |[Pablo García de los Salmones](https://github.com/DevPGSV)
-[@Adoosth](//telegram.me/Adoosth)                      | `!`          |       |                    |
-[@Empero](//telegram.me/Empero)                        | `!`          |0.12.2 |                    |
