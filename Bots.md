@@ -22,5 +22,3 @@ Host/Bot  Telegram Username                            |Command Prefix|Version|H
 [@DevPGSV](//telegram.me/DevPGSV)                      | `!`          |       |[Pablo García de los Salmones](https://github.com/DevPGSV)
 [@Adoosth](//telegram.me/Adoosth)                      | `!`          |       |                    |
 [@Empero](//telegram.me/Empero)                        | `!`          |0.12.2 |                    |
-
-Basic list [here](//github.com/yagop/telegram-bot/wiki/Bots)
