@@ -8,6 +8,7 @@ Bot|Command Prefix|Version|Telegram User|GitHub User|Code Repo
 [@TaliBOT](//telegram.me/TaliBOT)|`!`(Spanish)|0.12.1|[@Josepdal](//telegram.me/Josepdal)|[Josepdal](/Josepdal)
 [@asiabot](//telegram.me/asiabot)|`!`(Russian)| |[@christophernolan](//telegram.me/christophernolan)|[Kosov Roman](/i-like-a-boss)
 [@talismanbot](//telegram.me/talismanbot)|`!`|0.12.2
+[@leprobot](//telegram.me/leprobot)|`!`(Russian)|0.12.2||
 
 ### Other bots:
 Bot|Command Prefix|Telegram User|GitHub User|Code Repo
