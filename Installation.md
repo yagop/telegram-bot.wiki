@@ -42,4 +42,4 @@ To install everything on this page (except new user) in one command on debian-ba
 ```sh
 sudo apt-get update && sudo apt-get upgrade -y --force-yes && sudo apt-get install libreadline-dev libconfig-dev libssl-dev lua5.2 liblua5.2-dev libevent-dev make unzip git redis-server -y --force-yes && git clone https://github.com/yagop/telegram-bot.git && cd telegram-bot && ./launch.sh install && ./launch.sh
 ```
-After running that command, leave the VPS for a few minues-hours to download and compile everything and when you come back you should just have to enter your phone number :smile: 
+After running that command, leave the VPS for a few minutes-hours to download and compile everything and when you come back you should just have to enter your phone number :smile: 
