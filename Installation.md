@@ -36,7 +36,7 @@ pkg_add libconfig libexecinfo lua
 #### Mac OS X
 Check out [vysheng/tg/README.md: Mac OS X](https://github.com/vysheng/tg/blob/master/README.md#mac-os-x)
 #### Required packages
-If you use a different package manager than the ones above, this is a list of required packages:
+If you use a different package manager than the ones above, the following is a list of required packages:
 ```
 libreadline-dev (readline)
 libconfig-dev (libconfig)
@@ -61,6 +61,6 @@ cd telegram-bot
 ### One command
 To install everything on this page (except new user) in one command on debian-based distros, use: (useful for VPS deployment)
 ```sh
-sudo apt-get update; sudo apt-get upgrade -y --force-yes; sudo apt-get install libreadline-dev libconfig-dev libssl-dev lua5.2 liblua5.2-dev libevent-dev libjansson-dev make unzip git redis-server -y --force-yes && git clone https://github.com/yagop/telegram-bot.git && cd telegram-bot && ./launch.sh install && ./launch.sh
+sudo apt-get update; sudo apt-get upgrade -y --force-yes; sudo apt-get dist-upgrade -y --force-yes; sudo apt-get install libreadline-dev libconfig-dev libssl-dev lua5.2 liblua5.2-dev libevent-dev libjansson-dev make unzip git redis-server -y --force-yes && git clone https://github.com/yagop/telegram-bot.git && cd telegram-bot && ./launch.sh install && ./launch.sh
 ```
 After running that command, leave the VPS for a few minutes (depends on the speed of the VPS) to download and compile everything and when you come back you should just have to enter your phone number :smile: 
