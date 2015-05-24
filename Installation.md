@@ -14,7 +14,7 @@ If you are on debian, use the following commands:
 ```bash
 sudo apt-get update
 sudo apt-get upgrade
-sudo apt-get install libreadline-dev libconfig-dev libssl-dev lua5.2 liblua5.2-dev libevent-dev make unzip git redis-server
+sudo apt-get install libreadline-dev libconfig-dev libssl-dev lua5.2 liblua5.2-dev libevent-dev libjansson-dev make unzip git redis-server
 ```
 Else either check out [vysheng/tg/README.md#installation](https://github.com/vysheng/tg/blob/master/README.md#installation) or install the packages manually:
 ```
@@ -24,6 +24,7 @@ libssl-dev
 lua5.2
 liblua5.2-dev
 libevent-dev
+libjansson-dev
 make
 unzip
 git
