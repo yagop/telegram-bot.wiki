@@ -10,13 +10,14 @@ Now close the SSH session and log in to the new user that you set up (or logout 
 
 ## Installation
 ### Dependencies
-If you are on debian, use the following commands:
+#### Debian:
 ```bash
 sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get install libreadline-dev libconfig-dev libssl-dev lua5.2 liblua5.2-dev libevent-dev libjansson-dev make unzip git redis-server
 ```
-Else either check out [vysheng/tg/README.md#installation](https://github.com/vysheng/tg/blob/master/README.md#installation) or install the packages manually:
+#### Other distros:
+Check out [vysheng/tg/README.md#installation](https://github.com/vysheng/tg/blob/master/README.md#installation) or install the packages manually:
 ```
 libreadline-dev
 libconfig-dev
