@@ -6,7 +6,7 @@ Bot|Command Prefix|Version|Telegram User|GitHub User|Code Repo
 [@WalkmanBot](//telegram.me/WalkmanBot)|`!`|0.12.2|[@Walkman100](//telegram.me/Walkman100)|[Walkman100](/Walkman100)|[Walkman100/telegram-bot](/Walkman100/telegram-bot)
 [@TaliBOT](//telegram.me/TaliBOT)|`!`(Spanish)|0.12.1|[@Josepdal](//telegram.me/Josepdal)|[Josepdal](/Josepdal)
 [@talismanbot](//telegram.me/talismanbot)|`!`|0.12.2
-[@leprobot](//telegram.me/leprobot)|`!`(Russian)|0.12.2
+[@Leprobot](//telegram.me/leprobot)|`!`(Russian)|0.12.2
 
 ### Other bots:
 Bot|Command Prefix|Telegram User|GitHub User|Code Repo
