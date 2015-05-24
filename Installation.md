@@ -10,26 +10,45 @@ Now close the SSH session and log in to the new user that you set up (or logout 
 
 ## Installation
 ### Dependencies
-#### Debian:
+(from [vysheng/tg/README.md: Linux and BSDs](https://github.com/vysheng/tg/blob/master/README.md#linux-and-bsds))
+#### Debian
 ```bash
 sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get install libreadline-dev libconfig-dev libssl-dev lua5.2 liblua5.2-dev libevent-dev libjansson-dev make unzip git redis-server
 ```
-#### Other distros:
-Check out [vysheng/tg/README.md#installation](https://github.com/vysheng/tg/blob/master/README.md#installation) or install the packages manually:
+#### gentoo
+```bash
+sudo emerge -av sys-libs/readline dev-libs/libconfig dev-libs/openssl dev-lang/lua dev-libs/libevent dev-libs/jansson
 ```
-libreadline-dev
-libconfig-dev
-libssl-dev
+#### Fedora
+```bash
+sudo yum install lua-devel openssl-devel libconfig-devel readline-devel libevent-devel
+```
+#### FreeBSD
+```bash
+pkg install libconfig libexecinfo lua52
+```
+#### OpenBSD
+```bash
+pkg_add libconfig libexecinfo lua
+```
+#### Mac OS X
+Check out [vysheng/tg/README.md: Mac OS X](https://github.com/vysheng/tg/blob/master/README.md#mac-os-x)
+#### Required packages
+If you use a different package manager than the ones above, this is a list of required packages:
+```
+libreadline-dev (readline)
+libconfig-dev (libconfig)
+libssl-dev (openssl)
 lua5.2
-liblua5.2-dev
+liblua5.2-dev (liblua)
 libevent-dev
-libjansson-dev
+libjansson-dev (libjansson)
 make
 unzip
 git
-redis-server (might be redis)
+redis-server (redis)
 ```
 ### Bot installation
 ```bash
