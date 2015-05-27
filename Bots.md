@@ -2,7 +2,7 @@
 Bot|Command Prefix|Version|Telegram User|GitHub User|Code Repo
 ---|--------------|:-----:|-------------|:---------:|:-------:
 [@yagobot](//telegram.me/yagobot)|`!`|0.12.2|[@Yago_Perez](//telegram.me/Yago_Perez)|[Yago](/yagop)|[yagop/telegram-bot](/yagop/telegram-bot)
-[@HALIX_9000](//telegram.me/HALIX_9000)|`!`|0.12.1
+[@HALIX_9000](//telegram.me/HALIX_9000)|`!`|0.12.1||[LibreLabUCM](/LibreLabUCM)
 [@WalkmanBot](//telegram.me/WalkmanBot)|`!`|0.12.2|[@Walkman100](//telegram.me/Walkman100)|[Walkman100](/Walkman100)|[Walkman100/telegram-bot](/Walkman100/telegram-bot)
 [@TaliBOT](//telegram.me/TaliBOT)|`!`(Spanish)|0.12.1|[@Josepdal](//telegram.me/Josepdal)|[Josepdal](/Josepdal)
 [@talismanbot](//telegram.me/talismanbot)|`!`|0.12.2
