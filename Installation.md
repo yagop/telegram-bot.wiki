@@ -15,7 +15,7 @@ Now close the SSH session and log in to the new user that you set up (or logout 
 ```bash
 sudo apt-get update
 sudo apt-get upgrade
-sudo apt-get install libreadline-dev libconfig-dev libssl-dev lua5.2 liblua5.2-dev libevent-dev libjansson-dev make unzip git redis-server g++
+sudo apt-get install libreadline-dev libconfig-dev libssl-dev lua5.2 liblua5.2-dev libevent-dev libjansson-dev libpython-dev make unzip git redis-server g++
 ```
 #### gentoo
 ```bash
@@ -45,6 +45,7 @@ lua5.2
 liblua5.2-dev (liblua)
 libevent-dev
 libjansson-dev (libjansson)
+libpython-dev
 make
 unzip
 git
@@ -62,6 +63,6 @@ cd telegram-bot
 ### One command
 To install everything on this page (except new user) in one command on debian-based distros, use: (useful for VPS deployment)
 ```sh
-sudo apt-get update; sudo apt-get upgrade -y --force-yes; sudo apt-get dist-upgrade -y --force-yes; sudo apt-get install libreadline-dev libconfig-dev libssl-dev lua5.2 liblua5.2-dev libevent-dev libjansson-dev make unzip git redis-server g++ -y --force-yes && git clone https://github.com/yagop/telegram-bot.git && cd telegram-bot && ./launch.sh install && ./launch.sh
+sudo apt-get update; sudo apt-get upgrade -y --force-yes; sudo apt-get dist-upgrade -y --force-yes; sudo apt-get install libreadline-dev libconfig-dev libssl-dev lua5.2 liblua5.2-dev libevent-dev libjansson-dev libpython-dev make unzip git redis-server g++ -y --force-yes && git clone https://github.com/yagop/telegram-bot.git && cd telegram-bot && ./launch.sh install && ./launch.sh
 ```
 After running that command, leave the VPS for a few minutes (depends on the speed of the VPS) to download and compile everything and when you come back you should just have to enter your phone number :smile: 
