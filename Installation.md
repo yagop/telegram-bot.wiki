@@ -1,5 +1,5 @@
 ### Set up a user
-If you are connecting via SSH to a VPS, chances are you are logged in as root. `tg` (telegram-cli) doesn't run if you try to run it as root, so we need to set up a new user:
+If you are connecting via SSH to a VPS, chances are you are logged in as root. `tg` (telegram-cli) [doesn't run if you try to run it as root](//github.com/vysheng/tg/issues/563#issuecomment-106759216), so we need to set up a new user:
 ```bash
 useradd telegram-bot
 useradd telegram-bot sudo
