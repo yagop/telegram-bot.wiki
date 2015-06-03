@@ -8,6 +8,7 @@ Bot|Command Prefix|Version|Telegram User|GitHub User|Code Repo
 [@talismanbot](//telegram.me/talismanbot)|`!`|0.12.2
 [@Leprobot](//telegram.me/leprobot)|`!`(Russian)|0.12.2
 [@WhaleWhale](//telegram.me/whalewhale) |`!` | 0.12.2 | [@sp_99] (//telegram.me/sp_99) | [sp-99](/sp-99)
+[@tgbot](//telegram.me/tgbot) |`!` | 0.12.2 | [@yeah568] (//yeah568) | [yeah568](/yeah568)
 
 ### Other bots:
 Bot|Command Prefix|Telegram User|GitHub User|Code Repo
