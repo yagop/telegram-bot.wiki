@@ -15,7 +15,7 @@ Now close the SSH session and log in to the new user that you set up (or logout 
 ```bash
 sudo apt-get update
 sudo apt-get upgrade
-sudo apt-get install libreadline-dev libconfig-dev libssl-dev lua5.2 liblua5.2-dev libevent-dev libjansson-dev python-dev make unzip git redis-server g++
+sudo apt-get install libreadline-dev libconfig-dev libssl-dev lua5.2 liblua5.2-dev libevent-dev libjansson-dev libpython-dev make unzip git redis-server g++
 ```
 #### gentoo
 ```bash
