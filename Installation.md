@@ -4,7 +4,7 @@ If you are connecting via SSH to a VPS, chances are you are logged in as root. `
 adduser telegram-bot
 adduser telegram-bot sudo
 ```
-The first `useradd` command should set up user info eg. password.
+The first `adduser` command should set up user info eg. password.
 
 Now close the SSH session and log in to the new user that you set up (or logout and back in).
 
