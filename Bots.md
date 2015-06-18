@@ -15,3 +15,4 @@ Bot|Command Prefix|Telegram User|GitHub User|Code Repo
 ---|--------------|-------------|:---------:|:-------:
 [@faguette](//telegram.me/faguette)| `#`          |[@kenny0](//telegram.me/kenny0)        |[Kenny](/kenniki)|[kenniki/telegram-kybot](/kenniki/telegram-kybot)
 [@otouto](//telegram.me/otouto)    | `!`          |[@topkecleon](//telegram.me/topkecleon)|                    |
+[@ollpu](//telegram.me/ollpu)| `!` | [@ollpu](//telegram.me/ollpu) | [ollpu](/ollpu) | [ollpu/telegram-bot](/ollpu/telegram-bot)
