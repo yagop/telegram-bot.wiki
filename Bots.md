@@ -10,6 +10,7 @@ Bot|Command Prefix|Version|Telegram User|GitHub User|Code Repo
 [@WhaleWhale](//telegram.me/whalewhale) |`!` | 0.12.2 | [@sp_99] (//telegram.me/sp_99) | [sp-99](/sp-99)
 [@zeus_bot](//telegram.me/zeus_bot) |`!`(Russian) | 0.13.0 ||[attachi](/attachi)
 [@pingabot](//telegram.me/pingabot) |`!` | 0.13.0 | [@pando85] (//pando85) | [pando85](/pando85)
+[@alphamauricemy](//telegram.me/alphamauricemy)|`!`|0.13.0|[@Tester2009](//telegram.me/Tester2009)|[Muhammad Aliff Muazzam ](/alepcat1710)
 ### Other bots:
 Bot|Command Prefix|Telegram User|GitHub User|Code Repo
 ---|--------------|-------------|:---------:|:-------:
