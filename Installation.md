@@ -1,3 +1,5 @@
+[Read in Russian](https://github.com/yagop/telegram-bot/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B1%D0%BE%D1%82%D0%B0)
+
 ### Set up a user
 If you are connecting via SSH to a VPS, chances are you are logged in as root. `tg` (telegram-cli) [doesn't run if you try to run it as root](//github.com/vysheng/tg/issues/563#issuecomment-106759216), so we need to set up a new user:
 ```bash
