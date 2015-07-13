@@ -25,7 +25,7 @@ sudo emerge -av sys-libs/readline dev-libs/libconfig dev-libs/openssl dev-lang/l
 ```
 #### Fedora
 ```bash
-sudo yum install lua-devel openssl-devel libconfig-devel readline-devel libevent-devel libjansson-devel git redis gcc
+sudo yum install lua-devel openssl-devel libconfig-devel readline-devel libevent-devel libjansson-devel git redis gcc make unzip gcc-c++ expat-devel
 ```
 #### FreeBSD
 ```bash
