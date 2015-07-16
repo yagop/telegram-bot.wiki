@@ -7,7 +7,6 @@ Bot|Command Prefix|Version|Telegram User|GitHub User|Code Repo
 [@TaliBOT](//telegram.me/TaliBOT)|`!`(Spanish)|0.12.1|[@Josepdal](//telegram.me/Josepdal)|[Josepdal](/Josepdal)
 [@talismanbot](//telegram.me/talismanbot)|`!`|0.12.2
 [@Leprobot](//telegram.me/leprobot)|`!`(Russian)|0.12.2
-[@WhaleWhale](//telegram.me/whalewhale) |`!` | 0.12.2 | [@sp_99] (//telegram.me/sp_99) | [sp-99](/sp-99)
 [@zeus_bot](//telegram.me/zeus_bot) |`!`(Russian) | 0.13.0 ||[attachi](/attachi)
 [@pingabot](//telegram.me/pingabot) |`!` | 0.13.0 | [@pando85] (//pando85) | [pando85](/pando85)
 [@alphamauricemy](//telegram.me/alphamauricemy)|`!`|0.13.0|[@Tester2009](//telegram.me/Tester2009)|[Muhammad Aliff Muazzam ](/alepcat1710)
