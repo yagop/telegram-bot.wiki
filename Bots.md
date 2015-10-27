@@ -14,4 +14,4 @@ Bot|Command Prefix|Version|Telegram User|GitHub User|Code Repo
 Bot|Command Prefix|Telegram User|GitHub User|Code Repo
 ---|--------------|-------------|:---------:|:-------:
 [@faguette](//telegram.me/faguette)| `#`          |[@kenny0](//telegram.me/kenny0)        |[Kenny](/kenniki)|[kenniki/telegram-kybot](/kenniki/telegram-kybot)
-[@otouto](//telegram.me/otouto)    | `!`          |[@topkecleon](//telegram.me/topkecleon)|                    |
+[@mokubot](//telegram.me/mokubot)    | `!`          |[@topkecleon](//telegram.me/topkecleon)|                    |
