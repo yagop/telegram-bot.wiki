@@ -5,6 +5,7 @@ Bot|Command Prefix|Version|Telegram User|GitHub User|Code Repo
 [@HALIX_9000](//telegram.me/HALIX_9000)|`!`|0.12.1||[LibreLabUCM](/LibreLabUCM)
 ~~[@WalkmanBot](//telegram.me/WalkmanBot)~~ (Account deleted)|`!`|0.12.2|[@Walkman100](//telegram.me/Walkman100)|[Walkman100](/Walkman100)|[Walkman100/telegram-bot](/Walkman100/telegram-bot)
 [@TaliBOT](//telegram.me/TaliBOT)|`!`(Spanish)|0.12.1|[@Josepdal](//telegram.me/Josepdal)|[Josepdal](/Josepdal)
+[@Mr_Board](//telegram.me/Mr_Board)|`!`(Persian)|0.12.1|[@aminaleahmad](//telegram.me/aminaleahmad)|[aminaleahmad](/aminaleahmad)
 [@talismanbot](//telegram.me/talismanbot)|`!`|0.12.2
 [@Leprobot](//telegram.me/leprobot)|`!`(Russian)|0.12.2
 [@zeus_bot](//telegram.me/zeus_bot)|`!`(Russian)|0.13.0||[attachi](/attachi)
