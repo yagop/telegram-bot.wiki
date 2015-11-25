@@ -19,13 +19,17 @@ sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get install libreadline-dev libconfig-dev libssl-dev lua5.2 liblua5.2-dev libevent-dev libjansson-dev libpython-dev make unzip git redis-server g++
 ```
-#### gentoo
+#### Gentoo
 ```bash
 sudo emerge -av sys-libs/readline dev-libs/libconfig dev-libs/openssl dev-lang/lua dev-libs/libevent dev-libs/jansson
 ```
 #### Fedora
 ```bash
 sudo yum install lua-devel openssl-devel libconfig-devel readline-devel libevent-devel libjansson-devel git redis gcc make unzip gcc-c++ expat-devel
+```
+#### Arch Linux
+```bash 
+sudo pacman -S autoconf patch readline libconfig lua libevent jansson python make unzip redis gcc git
 ```
 #### FreeBSD
 ```bash
