@@ -8,7 +8,7 @@ Bot|Command Prefix|Version|Telegram User|GitHub User|Code Repo
 [@Mr_Board](//telegram.me/Mr_Board)|`!`(Persian)|0.12.1|[@aminaleahmad](//telegram.me/aminaleahmad)|[aminaleahmad](/aminaleahmad)
 [@talismanbot](//telegram.me/talismanbot)|`!`|0.12.2
 [@Leprobot](//telegram.me/leprobot)|`!`(Russian)|0.12.2
-~~[@zeus_bot](//telegram.me/zeus_bot)~~|`!`(Russian)|0.13.0||[attachi](/attachi)
+~~[@zeus_bot](//telegram.me/zeus_bot)~~ (Account deleted)|`!`(Russian)|0.13.0||[attachi](/attachi)
 [@pingabot](//telegram.me/pingabot)|`!`|0.13.0|[@pando85](//pando85)|[pando85](/pando85)
 [@RengeMiyauchi](//telegram.me/RengeMiyauchi)|`!`|0.13.0|[@Tester2009](//telegram.me/Tester2009)|[Muhammad Aliff Muazzam ](/alepcat1710)
 ### Other bots:
