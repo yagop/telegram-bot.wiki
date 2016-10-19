@@ -14,6 +14,6 @@ Bot|Command Prefix|Version|Telegram User|GitHub User|Code Repo
 ### Other bots:
 Bot|Command Prefix|Telegram User|GitHub User|Code Repo
 ---|--------------|-------------|:---------:|:-------:
-[@faguette](//telegram.me/faguette)|`#`|[@kenny0](//telegram.me/kenny0)        |[Kenny](/kenniki)|[kenniki/telegram-kybot](/kenniki/telegram-kybot)
+[@faguette](//telegram.me/faguette)|`#`|[@kenny0](//telegram.me/kenny0)        |[Kenny](/kenniki)|~~[kenniki/telegram-kybot](/kenniki/telegram-kybot)~~
 [@mokubot](//telegram.me/mokubot)|`!`|[@topkecleon](//telegram.me/topkecleon)|                    |
-[@bonbot](//telegram.me/bonbot)|`/`|[@luckydonald](//telegram.me/luckydonald)|                    |
+[@bonbot](//telegram.me/bonbot)|`/`|[@luckydonald](//telegram.me/luckydonald)| @luckydonald       |
